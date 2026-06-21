@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# Local audio inputs/outputs
+*.wav
+*.WAV
+*.bwf
+*.BWF
+piste extraite/
+
+# Temporary files
+*.tmp
+*.log
+*.zip
+.DS_Store
+Thumbs.db
